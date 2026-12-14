@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "fs-faketp",
+  "version": "${version}",
+  "name": "fs-faketp",
+  "description": "Fake teleport (serwerowy): /fs-tp <nick> - ogladasz gracza jak w spectatorze, a inni widza cie w starym miejscu.",
+  "authors": ["you"],
+  "environment": "*",
+  "entrypoints": { "main": ["pl.fsfaketp.FsFakeTp"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
